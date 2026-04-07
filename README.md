@@ -41,6 +41,6 @@ Ursprungsquelle: Tableau Public Sample Data (2015).
 51.290 Bestellungen, 24 Variablen, Zeitraum 2011–2014.
 
 ## Autorin
-**Neele Hüsgen** | Matrikelnummer: 200101  
+**Neele Hüsgen** | Matrikelnummer: *****  
 Digital Business University of Applied Sciences  
 Modul: ADS-04 Machine Learning in Python | Prüfer: Prof. Marcel Hebing
